@@ -3,28 +3,45 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>MarkDown Editor Home</title>
-    <link
-      rel="stylesheet"
-      href="{{ url_for('static', filename='css/style.css') }}"
-    />
+    <title>Online Markdown Editor – Live Preview & Distraction-Free Writing</title>
+    <meta name="description" content="Write Markdown with less noise and more hashes. Use our free online Markdown editor to write and see your formatting rendered live as you type." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://markdown-editor-f0b1.onrender.com/" />
     <meta name="msvalidate.01" content="F2C5E8DDFC6790A6D1564DAEC9F75006" />
     <meta name="google-site-verification" content="vUKpTHLErub7eZbY2vFK6w92I4A5ues2xRN3_skiayo" />
+    <meta property="og:title" content="Online Markdown Editor – Live Preview" />
+    <meta property="og:description" content="Write Markdown and see it rendered live as you type. Less noise. More # hashes." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://markdown-editor-f0b1.onrender.com/" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
   </head>
+
   <body class="home-page">
     <main class="home-card">
-      <h1>Welcome to MarkDown Editor</h1>
-      <h3>Less noise. More # hashes.</h3>
-      <p>Write Markdown and see it rendered as you type</p>
-      <nav class="home-links">
+      <h1>Online Markdown Editor</h1>
+      <h2>Less noise. More # hashes.</h2>
+      <p>Write Markdown and see it rendered live as you type in a fast, distraction-free workspace.</p>
+
+      <nav class="home-links" aria-label="Primary Navigation">
         <a href="{{ url_for('login') }}">Log in</a>
         <a href="{{ url_for('signup') }}">Sign up</a>
         <a href="{{ url_for('demo') }}">Try demo</a>
       </nav>
+
+      <section class="features">
+        <h3>Why Use Our Markdown Editor?</h3>
+        <ul>
+          <li><strong>Real-Time Preview:</strong> Instantly see formatted headings, lists, and code blocks as you type.</li>
+          <li><strong>Clean Interface:</strong> Minimalist design that keeps your focus entirely on your writing.</li>
+          <li><strong>Instant Demo:</strong> Try the editor right in your browser without creating an account.</li>
+        </ul>
+      </section>
     </main>
+
     <footer class="site-footer">
-      🄫2026 itsu19971223, uSER12157, 123Gamer911
+      &copy; 2026 itsu19971223, uSER12157, 123Gamer911
     </footer>
+
     <script src="{{ url_for('static', filename='js/main.js') }}"></script>
   </body>
 </html>
