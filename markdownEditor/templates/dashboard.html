@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard ·HashNote</title>
+    <title>Dashboard · Draftly</title>
     <link
       rel="stylesheet"
       href="{{ url_for('static', filename='css/style.css') }}?v=6"
     />
-      <link
+    <link
       rel="icon"
       type="image/png"
       href="{{ url_for('static', filename='images/favicon.png') }}"
@@ -19,10 +19,10 @@
       <a
         class="brand"
         href="{{ url_for('dashboard') }}"
-        aria-label="HashNote dashboard"
+        aria-label="Draftly dashboard"
       >
         <span class="brand-mark" aria-hidden="true">M</span>
-        <span>HashNote</span>
+        <span>Draftly</span>
       </a>
       <div class="dashboard-header-actions">
         <span class="welcome-user">{{ current_user.name }}</span>
