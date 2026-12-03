@@ -3,8 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Markdown Editor Demo</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=4" />
+    <title>HashNote - Demo</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}?v=6"
+    />
+    <meta name="msvalidate.01" content="F2C5E8DDFC6790A6D1564DAEC9F75006" />
   </head>
   <body class="editor-page">
     <header class="editor-header">
@@ -16,7 +20,7 @@
         </svg>
         <span>Go home</span>
       </a>
-      <h1 class="editor-title">Markdown Editor Demo</h1>
+      <h1 class="editor-title">HashNote Demo</h1>
       <nav class="demo-actions" aria-label="Account">
         <a href="{{ url_for('login') }}">Log in</a>
         <a href="{{ url_for('signup') }}">Sign up</a>
@@ -34,8 +38,7 @@
 
 Type on the left and see the preview update on the right. You can delete this text and try on your own!
 
-**Bold**, *italic*, and `inline code`
-</textarea
+**Bold**, *italic*, and `inline code`</textarea
           >
         </div>
       </section>
@@ -46,6 +49,9 @@ Type on the left and see the preview update on the right. You can delete this te
     <footer class="site-footer">
       🄫2026 itsu19971223, uSER12157, 123Gamer911
     </footer>
-    <script src="{{ url_for('static', filename='js/main.js') }}?v=4" defer></script>
+    <script
+      src="{{ url_for('static', filename='js/main.js') }}?v=4"
+      defer
+    ></script>
   </body>
 </html>
