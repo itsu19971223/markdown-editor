@@ -3,20 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Markdown Editor</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=5" />
+    <title>HashNote</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=6" />
   </head>
   <body class="editor-page">
     <header class="editor-header">
-      <a class="editor-home-link" href="{{ url_for('index') }}">
+      <a class="editor-home-link" href="{{ url_for('dashboard') }}">
         <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
-          <path
-            d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"
-          />
+          <rect x="3" y="3" width="8" height="8" rx="1.5" />
+          <rect x="13" y="3" width="8" height="5" rx="1.5" />
+          <rect x="13" y="10" width="8" height="11" rx="1.5" />
+          <rect x="3" y="13" width="8" height="8" rx="1.5" />
         </svg>
-        <span>Go home</span>
+        <span>Dashboard</span>
       </a>
-      <h1 class="editor-title">Markdown Editor</h1>
+      <h1 class="editor-title">HashNote</h1>
       <div class="editor-actions">
         <div class="document-controls">
           <input
@@ -138,6 +139,7 @@
               </button>
             </form>
           </section>
+        </div>
     </header>
     {% with messages = get_flashed_messages() %} {% if messages %}
     <div class="editor-notices" role="status">
