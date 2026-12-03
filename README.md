@@ -1,5 +1,6 @@
-# Quire
-<img width="2736" height="912" alt="image" src="https://github.com/user-attachments/assets/0f27b089-ffe1-43c3-9d51-3675dfbcf914" />
+# Qubrix Notes
+<img width="512" height="171" alt="image" src="https://github.com/user-attachments/assets/b67d8330-52ee-4c7c-bbcf-66a13a4befa5" />
+
 
 
 
