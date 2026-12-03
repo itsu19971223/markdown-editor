@@ -1,5 +1,6 @@
 # HashNote
-<img width="900" height="180" alt="image" src="https://github.com/user-attachments/assets/1445cc90-7f26-4a70-8615-8b8f1cf5922b" />
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/ed03b7b7-686a-40f7-bd17-ff2e246b0b7c" />
+
 
 A fast, lightweight, and user-friendly web-based Markdown editor that allows users to write, preview, and export Markdown documents in real time.
 
@@ -14,7 +15,7 @@ Export content as Markdown or txt files
 Dark mode support (Building)
 Responsive design for desktop and mobile devices (Building)
 Keyboard shortcuts (Building)
-Syntax highlighting
+Syntax highlighting (Building)
 
 
 ## Demo
