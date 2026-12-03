@@ -1,5 +1,6 @@
-# HashNote
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/ed03b7b7-686a-40f7-bd17-ff2e246b0b7c" />
+# Quire
+<img width="2736" height="912" alt="image" src="https://github.com/user-attachments/assets/0f27b089-ffe1-43c3-9d51-3675dfbcf914" />
+
 
 
 A fast, lightweight, and user-friendly web-based Markdown editor that allows users to write, preview, and export Markdown documents in real time.
