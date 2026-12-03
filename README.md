@@ -1,4 +1,4 @@
-# Markdown-editor
+# HashNote
 <img width="900" height="180" alt="image" src="https://github.com/user-attachments/assets/1445cc90-7f26-4a70-8615-8b8f1cf5922b" />
 
 A fast, lightweight, and user-friendly web-based Markdown editor that allows users to write, preview, and export Markdown documents in real time.
