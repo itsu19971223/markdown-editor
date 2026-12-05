@@ -3,15 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard · Qubrix Notes</title>
+    <title>Dashboard ·Qubrix Notes</title>
     <link
       rel="stylesheet"
       href="{{ url_for('static', filename='css/style.css') }}?v=6"
-    />
-    <link
-      rel="icon"
-      type="image/png"
-      href="{{ url_for('static', filename='images/favicon.png') }}"
     />
   </head>
   <body class="dashboard-page">
@@ -43,10 +38,9 @@
       {% endif %} {% endwith %}
       <section class="dashboard-welcome">
         <div>
-          <p class="eyebrow">YOUR WORKSPACE</p>
           <h1>Good to see you, {{ current_user.name }}.</h1>
           <p class="dashboard-subtitle">
-            Pick up where you left off, or start a fresh page.
+            Reopen your doc, or start with the new page.
           </p>
         </div>
         <a
@@ -77,7 +71,7 @@
               <span class="file-icon" aria-hidden="true">MD</span>
               <span class="file-info">
                 <strong>{{ document.title }}</strong>
-                <small>Updated {{ document.updated_at }}</small>
+                <small>Updated {{ document.updated_at|relative_time }}</small>
               </span>
               <span class="file-open" aria-hidden="true">Open&nbsp; →</span>
             </a>
