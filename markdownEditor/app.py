@@ -1,5 +1,6 @@
 import importlib
 import os
+from datetime import datetime, timezone
 
 try:
     psycopg = importlib.import_module("psycopg")
@@ -49,6 +50,45 @@ def get_secret_key():
     return secret_key
 
 app.secret_key = get_secret_key()
+
+@app.template_filter("relative_time")
+def relative_time(value):
+    if value is None:
+        return ""
+
+    if isinstance(value, str):
+        try:
+            value = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            return ""
+
+    if value.tzinfo is None:
+        value = value.replace(tzinfo=timezone.utc)
+
+    elapsed = datetime.now(timezone.utc) - value.astimezone(timezone.utc)
+    seconds = max(0, int(elapsed.total_seconds()))
+
+    if seconds < 60:
+        return "just now"
+
+    minutes = seconds // 60
+    if minutes < 60:
+        return f"{minutes} minute{'s' if minutes != 1 else ''} ago"
+
+    hours = minutes // 60
+    if hours < 24:
+        return f"{hours} hour{'s' if hours != 1 else ''} ago"
+
+    days = hours // 24
+    if days < 30:
+        return f"{days} day{'s' if days != 1 else ''} ago"
+
+    months = days // 30
+    if months < 12:
+        return f"{months} month{'s' if months != 1 else ''} ago"
+
+    years = months // 12
+    return f"{years} year{'s' if years != 1 else ''} ago"
 
 def normalize_database_url(url):
     # Render gives postgres:// but psycopg wants postgresql://
@@ -409,7 +449,7 @@ def update_account():
         return redirect(url_for("login"))
 
     name = request.form.get("name", "").strip()
-    email = request.form.get("email", "").strip()
+    email = request.form.get("email", "").strip().lower()
     current_password = request.form.get("current_password", "")
     new_password = request.form.get("new_password", "")
 
